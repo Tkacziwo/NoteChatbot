@@ -1,0 +1,1 @@
+ROZPAKOWAĆ zip przed użyciem!
